@@ -1,0 +1,66 @@
+src=1032
+src=520
+tcp private
+cnt=b8 srv=b5
+cnt=b8 srv=b4
+cnt=b9 srv=b5
+cnt=b8 srv=b3
+serr=1.00 rerr=0.00 same=0.01
+cnt=b9 srv=b4
+cnt=b7 srv=b5
+cnt=b7 srv=b4
+cnt=b7 srv=b3
+serr=1.00 rerr=0.00 same=0.02
+cnt=b6 srv=b4 serr=1.00
+telnet S0
+ftp_data S0
+rerr=1.00 same=0.01
+serr=1.00 rerr=0.00 same=0.00
+cnt=b5 srv=b4 serr=1.00
+serr=1.00 rerr=0.00 same=0.03
+finger S0 src=0 dst=0 dur=b0 land=0
+rerr=1.00 same=0.02
+rerr=1.00 same=0.00
+src=54540
+http RSTR
+same=0.00 diff=1.00
+SF src=1
+diff=0.95
+same=0.01 diff=1.00
+diff=0.96
+src=20
+eco_i SF src=8
+src=18
+private REJ
+SF src=0 dst=0
+rerr=1.00 same=1.00 diff=0.00 dhc=b6 dhs=b2
+src=1 dst=0
+RSTR src=0
+cnt=b2 srv=b1 serr=0.00 rerr=1.00
+RSTOS0
+diff=0.53
+src=334 dst=0
+hot=28
+dst=0 dur=b13
+src=7045
+src=246 dst=0
+src=832
+hot=20
+ftp_data SF src=30
+dur=b14 land=0 frag=0 urg=0 hot=6
+dur=b14 land=0 frag=0 urg=0 hot=5
+dur=b14 land=0 frag=0 urg=0 hot=19
+src=28
+SH
+private SF src=207
+src=215 dst=0
+private SF src=100
+hot=1 fail=1
+hot=2 fail=1
+comp=2 root=1
+hot=3 fail=0 login=1 comp=4
+hot=3 fail=0 login=1 comp=1
+dst=5020
+dst=2072
+files=4
+src=1567

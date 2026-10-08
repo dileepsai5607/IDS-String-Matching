@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+# optional: only for live capture in ids/packet_sniffer.py
+scapy>=2.5

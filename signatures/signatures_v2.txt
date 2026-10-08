@@ -1,0 +1,35 @@
+src=1032 dst=0
+src=520
+tcp private
+srv=b4 serr=1.00
+srv=b5 serr=1.00
+diff=0.07
+srv=b3 serr=1.00
+src=54540
+http RSTR
+same=0.00
+src=1
+src=8 dst=0
+src=18
+rerr=1.00 same=1.00 diff=0.00 dhc=b6 dhs=b2
+other RSTR
+RSTR src=0
+rerr=1.00 same=0.50
+src=334 dst=0
+hot=28
+dst=0 dur=b13
+src=246 dst=0
+src=7045
+dst=0 dur=b3
+ftp_data SF src=30
+hot=20
+dur=b14 land=0 frag=0 urg=0 hot=6
+dur=b14 land=0 frag=0 urg=0 hot=19
+src=28
+SH
+src=207 dst=0
+src=100
+fail=1
+hot=3
+ftp_data SF src=0
+comp=2 root=1
