@@ -1,0 +1,49 @@
+{
+  "n_features": 116,
+  "n_train": 470786,
+  "n_test": 3374,
+  "n_timing": 20000,
+  "hidden_layer_sizes": [
+    64,
+    32
+  ],
+  "n_iter": 9,
+  "accuracy": 0.9330171902786011,
+  "precision": 1.0,
+  "recall": 0.9264801561483409,
+  "f1": 0.961837217156366,
+  "TP": 2848,
+  "FP": 0,
+  "TN": 300,
+  "FN": 226,
+  "recall_registered_categories": 0.9495245062179956,
+  "recall_unregistered_categories": 0.7411764705882353,
+  "unregistered_attacks_caught": 252,
+  "unregistered_attacks_total": 340,
+  "build_time_ms": 36074.38611984253,
+  "build_peak_memory_bytes": 478484965,
+  "scan_time_ms": 16.396760940551758,
+  "avg_time_per_packet_us": 0.8198380470275879,
+  "throughput_pkt_s": 1219753.1007808298,
+  "scan_peak_memory_bytes": 15361052,
+  "param_memory_bytes": 76808,
+  "hybrid_cascade": {
+    "accuracy": 0.973918197984588,
+    "precision": 1.0,
+    "recall": 0.9713728041639558,
+    "f1": 0.9854785478547855,
+    "TP": 2986,
+    "FP": 0,
+    "TN": 300,
+    "FN": 88,
+    "recall_registered_categories": 1.0,
+    "recall_unregistered_categories": 0.7411764705882353,
+    "ann_invocations": 640,
+    "exact_stage_confusion": {
+      "TP": 2734,
+      "FP": 0,
+      "TN": 300,
+      "FN": 340
+    }
+  }
+}

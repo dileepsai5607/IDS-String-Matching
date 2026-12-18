@@ -1,0 +1,61 @@
+main: 43 signatures, mined in 22s
+  main seed 42 novelty iforest 1s
+  main seed 42 novelty ae 0s
+  main seed 42 novelty knn 3s
+  main seed 42 mlp 7s
+  main seed 42 rf 12s
+  main seed 42 gbt 5s
+  main seed 43 novelty iforest 1s
+  main seed 43 novelty ae 0s
+  main seed 43 novelty knn 3s
+  main seed 43 mlp 4s
+  main seed 43 rf 11s
+  main seed 43 gbt 5s
+  main seed 44 novelty iforest 1s
+  main seed 44 novelty ae 3s
+  main seed 44 novelty knn 3s
+  main seed 44 mlp 6s
+  main seed 44 rf 12s
+  main seed 44 gbt 5s
+  main seed 45 novelty iforest 1s
+  main seed 45 novelty ae 1s
+  main seed 45 novelty knn 3s
+  main seed 45 mlp 8s
+  main seed 45 rf 12s
+  main seed 45 gbt 5s
+  main seed 46 novelty iforest 1s
+  main seed 46 novelty ae 0s
+  main seed 46 novelty knn 3s
+  main seed 46 mlp 7s
+  main seed 46 rf 12s
+  main seed 46 gbt 5s
+  main seed 47 novelty iforest 1s
+  main seed 47 novelty ae 0s
+  main seed 47 novelty knn 3s
+  main seed 47 mlp 8s
+  main seed 47 rf 12s
+  main seed 47 gbt 4s
+  main seed 48 novelty iforest 1s
+  main seed 48 novelty ae 0s
+  main seed 48 novelty knn 3s
+  main seed 48 mlp 7s
+  main seed 48 rf 12s
+  main seed 48 gbt 5s
+  main seed 49 novelty iforest 1s
+  main seed 49 novelty ae 0s
+  main seed 49 novelty knn 3s
+  main seed 49 mlp 5s
+  main seed 49 rf 13s
+  main seed 49 gbt 5s
+  main seed 50 novelty iforest 1s
+  main seed 50 novelty ae 0s
+  main seed 50 novelty knn 3s
+  main seed 50 mlp 5s
+  main seed 50 rf 12s
+  main seed 50 gbt 5s
+  main seed 51 novelty iforest 1s
+  main seed 51 novelty ae 0s
+  main seed 51 novelty knn 3s
+  main seed 51 mlp 7s
+  main seed 51 rf 12s
+  main seed 51 gbt 5s

@@ -1,0 +1,29 @@
+{
+  "n_signatures": 43,
+  "n_records": 40734,
+  "matchers": {
+    "KMP": {
+      "throughput_rps": 741.5136386091158,
+      "detected": 6583
+    },
+    "Rabin-Karp": {
+      "throughput_rps": 500.566932529988,
+      "detected": 6583
+    },
+    "Aho-Corasick": {
+      "throughput_rps": 66182.84280072176,
+      "detected": 6583
+    },
+    "Bloom filter": {
+      "throughput_rps": 200.52494365713963,
+      "detected": 6583
+    }
+  },
+  "agreement": {
+    "KMP": 40734,
+    "Rabin-Karp": 40734,
+    "Aho-Corasick": 40734,
+    "Bloom filter": 40734
+  },
+  "all_identical": true
+}
